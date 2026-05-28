@@ -1,0 +1,5 @@
+.DS_Store
+.build/
+TokenChecker.app/
+*.xcworkspace/xcuserdata/
+DerivedData/
